@@ -1,0 +1,5 @@
+{
+"A320": {"rows":24,"cols":"ABCDEF","businessRows":4},
+"B737": {"rows":26,"cols":"ABCDEF","businessRows":3},
+"A321": {"rows":30,"cols":"ABCDEF","businessRows":5}
+}
