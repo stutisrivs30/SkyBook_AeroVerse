@@ -1,0 +1,6 @@
+[
+{"code":"AN","name":"AeroNova","factor":1.05},
+{"code":"BJ","name":"BlueJet","factor":0.94},
+{"code":"IW","name":"Indus Wings","factor":1.0},
+{"code":"HA","name":"Himalaya Air","factor":1.1}
+]
